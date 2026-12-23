@@ -1,0 +1,9 @@
+{
+  "id": "pomodoro-focus",
+  "name": "Pomodoro Focus",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "A polished Pomodoro timer with a circular progress ring, focus and break modes, daily stats and a live status bar countdown.",
+  "author": "yasin azizi",
+  "isDesktopOnly": false
+}
